@@ -1,0 +1,47 @@
+body {
+  background-color: #000;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#portfolio {
+  text-align: center;
+  padding: 20px;
+}
+
+#dp img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px white;
+  margin-bottom: 15px;
+}
+
+#line1 h3 {
+  color: silver;
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-family: Verdana, Geneva, sans-serif;
+}
+
+#Name h1 {
+  color: gold;
+  font-size: 32px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-family: Georgia, 'Times New Roman', serif; 
+}
+
+#info p {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
